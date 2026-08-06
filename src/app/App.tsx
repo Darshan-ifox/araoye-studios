@@ -32,7 +32,6 @@ const FILMS = [
 
 const STATS = [
   { value: "12+", label: "Original Productions" },
-  { value: "4", label: "International Awards" },
   { value: "38", label: "Countries Reached" },
   { value: "2017", label: "Founded" },
 ];
@@ -208,7 +207,7 @@ export default function App() {
 
         {/* STATS */}
         <section className="border-y border-border bg-secondary/30">
-          <div className="max-w-7xl mx-auto px-6 md:px-10 py-12 grid grid-cols-2 md:grid-cols-4 gap-8">
+          <div className="max-w-7xl mx-auto px-6 md:px-10 py-12 grid grid-cols-2 md:grid-cols-3 gap-8">
             {STATS.map((s) => (
               <div key={s.label} className="text-center md:text-left">
                 <p className="font-['Playfair_Display',serif] font-black text-4xl md:text-5xl text-primary mb-1">
@@ -486,7 +485,7 @@ export default function App() {
         <footer className="border-t border-border py-8">
           <div className="max-w-7xl mx-auto px-6 md:px-10 flex flex-col md:flex-row items-center justify-between gap-4">
             <p className="font-['DM_Mono',monospace] text-xs text-muted-foreground tracking-widest">
-              © 2025 ARAOYE STUDIOS. ALL RIGHTS RESERVED.
+              © 2026 ARAOYE STUDIOS. ALL RIGHTS RESERVED.
             </p>
             <div className="flex gap-6">
               {["Privacy Policy", "Terms", "Sitemap"].map((l) => (
