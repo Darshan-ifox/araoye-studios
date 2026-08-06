@@ -78,7 +78,7 @@ export default function App() {
           <nav className="max-w-7xl mx-auto px-6 md:px-10 h-16 flex items-center justify-between">
             <button
               onClick={() => scrollTo("hero")}
-              className="font-['Playfair_Display',serif] font-black text-lg tracking-[0.2em] uppercase text-foreground hover:text-primary transition-colors"
+              className="font-['Playfair_Display',serif] cursor-pointer font-black text-lg tracking-[0.2em] uppercase text-foreground hover:text-primary transition-colors"
               aria-label="ARAOYE STUDIOS home"
             >
               ARAOYE<span className="text-primary">.</span>
@@ -89,21 +89,21 @@ export default function App() {
                 <button
                   key={s}
                   onClick={() => scrollTo(s)}
-                  className="text-sm tracking-widest uppercase text-muted-foreground hover:text-foreground transition-colors font-['DM_Mono',monospace]"
+                  className="text-sm cursor-pointer tracking-widest uppercase text-muted-foreground hover:text-foreground transition-colors font-['DM_Mono',monospace]"
                 >
                   {s}
                 </button>
               ))}
               <button
-                onClick={() => scrollTo("subscribe")}
-                className="text-sm tracking-widest uppercase bg-primary text-primary-foreground px-5 py-2 hover:bg-primary/80 transition-colors font-['DM_Mono',monospace] font-medium"
+                onClick={() => {window.location.href = "mailto:info@araoyestudios.com?subject=Stay%20Updated&body=I'm%20interested";}}
+                className="text-sm cursor-pointer tracking-widest uppercase bg-primary text-primary-foreground px-5 py-2 hover:bg-primary/80 transition-colors font-['DM_Mono',monospace] font-medium"
               >
                 Get Updates
               </button>
             </div>
 
             <button
-              className="md:hidden text-foreground"
+              className="md:hidden cursor-pointer text-foreground"
               onClick={() => setMenuOpen(!menuOpen)}
               aria-label="Toggle menu"
             >
@@ -118,14 +118,14 @@ export default function App() {
                 <button
                   key={s}
                   onClick={() => scrollTo(s)}
-                  className="text-sm tracking-widest uppercase text-muted-foreground hover:text-foreground transition-colors text-left font-['DM_Mono',monospace]"
+                  className="text-sm cursor-pointer tracking-widest uppercase text-muted-foreground hover:text-foreground transition-colors text-left font-['DM_Mono',monospace]"
                 >
                   {s}
                 </button>
               ))}
               <button
-                onClick={() => scrollTo("subscribe")}
-                className="text-sm tracking-widest uppercase bg-primary text-primary-foreground px-5 py-2 hover:bg-primary/80 transition-colors font-['DM_Mono',monospace] font-medium text-left"
+                onClick={() => {window.location.href = "mailto:info@araoyestudios.com?subject=Stay%20Updated&body=I'm%20interested";}}
+                className="text-sm cursor-pointer tracking-widest uppercase bg-primary text-primary-foreground px-5 py-2 hover:bg-primary/80 transition-colors font-['DM_Mono',monospace] font-medium text-left"
               >
                 Get Updates
               </button>
@@ -178,15 +178,15 @@ export default function App() {
               <div className="flex flex-col sm:flex-row gap-4">
                 <button
                   onClick={() => scrollTo("films")}
-                  className="group flex items-center gap-3 bg-primary text-primary-foreground px-8 py-4 text-sm tracking-widest uppercase font-medium hover:bg-primary/80 transition-all duration-300 font-['DM_Mono',monospace]"
+                  className="group cursor-pointer flex items-center gap-3 bg-primary text-primary-foreground px-8 py-4 text-sm tracking-widest uppercase font-medium hover:bg-primary/80 transition-all duration-300 font-['DM_Mono',monospace]"
                   aria-label="View our films"
                 >
                   Our Films
                   <ArrowRight size={16} className="group-hover:translate-x-1 transition-transform" />
                 </button>
                 <button
-                  onClick={() => scrollTo("subscribe")}
-                  className="group flex items-center gap-3 border border-border text-foreground px-8 py-4 text-sm tracking-widest uppercase font-medium hover:border-primary hover:text-primary transition-all duration-300 font-['DM_Mono',monospace]"
+                  onClick={() => {window.location.href = "mailto:info@araoyestudios.com?subject=Stay%20Updated&body=I'm%20interested";}}
+                  className="group cursor-pointer flex items-center gap-3 border border-border text-foreground px-8 py-4 text-sm tracking-widest uppercase font-medium hover:border-primary hover:text-primary transition-all duration-300 font-['DM_Mono',monospace]"
                   aria-label="Get notified about new releases"
                 >
                   <Play size={14} fill="currentColor" />
@@ -198,7 +198,7 @@ export default function App() {
 
           <button
             onClick={() => scrollTo("films")}
-            className="absolute bottom-8 left-1/2 -translate-x-1/2 text-muted-foreground hover:text-primary transition-colors animate-bounce"
+            className="absolute cursor-pointer bottom-8 left-1/2 -translate-x-1/2 text-muted-foreground hover:text-primary transition-colors animate-bounce"
             aria-label="Scroll down"
           >
             <ChevronDown size={24} />
@@ -207,9 +207,9 @@ export default function App() {
 
         {/* STATS */}
         <section className="border-y border-border bg-secondary/30">
-          <div className="max-w-7xl mx-auto px-6 md:px-10 py-12 grid grid-cols-2 md:grid-cols-3 gap-8">
+          <div className="max-w-7xl mx-auto px-6 md:px-10 py-12 grid grid-cols-3 md:grid-cols-3 gap-4 md:gap-8">
             {STATS.map((s) => (
-              <div key={s.label} className="text-center md:text-left">
+              <div key={s.label} className="text-center">
                 <p className="font-['Playfair_Display',serif] font-black text-4xl md:text-5xl text-primary mb-1">
                   {s.value}
                 </p>
@@ -244,7 +244,7 @@ export default function App() {
                 <button
                   key={f.title}
                   onClick={() => setActiveFilm(i)}
-                  className={`px-6 py-3 text-xs tracking-widest uppercase font-['DM_Mono',monospace] whitespace-nowrap border-b-2 transition-all duration-200 ${
+                  className={`px-6 py-3 cursor-pointer text-xs tracking-widest uppercase font-['DM_Mono',monospace] whitespace-nowrap border-b-2 transition-all duration-200 ${
                     activeFilm === i
                       ? "border-primary text-primary"
                       : "border-transparent text-muted-foreground hover:text-foreground"
@@ -291,7 +291,7 @@ export default function App() {
                     </p>
                     <button
                       onClick={() => scrollTo("subscribe")}
-                      className="group flex items-center gap-3 text-primary text-sm tracking-widest uppercase font-['DM_Mono',monospace] font-medium hover:gap-5 transition-all duration-300 w-fit border-b border-primary pb-1"
+                      className="group cursor-pointer flex items-center gap-3 text-primary text-sm tracking-widest uppercase font-['DM_Mono',monospace] font-medium hover:gap-5 transition-all duration-300 w-fit border-b border-primary pb-1"
                       aria-label={`Get notified about ${film.title}`}
                     >
                       Get Release Updates
@@ -410,7 +410,7 @@ export default function App() {
                 />
                 <button
                   type="submit"
-                  className="group bg-primary text-primary-foreground px-8 py-4 text-xs tracking-widest uppercase font-['DM_Mono',monospace] font-medium hover:bg-primary/80 transition-colors whitespace-nowrap flex items-center justify-center gap-2 border border-primary"
+                  className="group cursor-pointer bg-primary text-primary-foreground px-8 py-4 text-xs tracking-widest uppercase font-['DM_Mono',monospace] font-medium hover:bg-primary/80 transition-colors whitespace-nowrap flex items-center justify-center gap-2 border border-primary"
                   aria-label="Subscribe to ARAOYE STUDIOS updates"
                 >
                   Subscribe
