@@ -113,7 +113,7 @@ export default function App() {
 
           {/* Mobile menu */}
           {menuOpen && (
-            <div className="md:hidden bg-background border-b border-border px-6 pb-6 flex flex-col gap-4">
+            <div className="md:hidden bg-background border-b border-border px-6 py-6 flex flex-col gap-4">
               {["films", "about", "contact"].map((s) => (
                 <button
                   key={s}
