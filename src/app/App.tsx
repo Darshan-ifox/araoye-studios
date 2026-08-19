@@ -128,28 +128,16 @@ export default function App() {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
-  const [isSending, setIsSending] = useState(false);
-  const handleSubmit = async (e: React.FormEvent) => {
+  const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     if (!email || !email.includes("@")) return;
-    setIsSending(true);
-    try {
-      await fetch("https://script.google.com/macros/s/AKfycbxWnbBdOqYBKmieJVmS3WrlaDdn2og2V9DRixW8lh8RepJLrjcZbqZQWh8Wow96UfHO/exec", {
-        method: "POST",
-        mode: "no-cors",
-        headers: { "Content-Type": "text/plain" },
-        body: JSON.stringify({ email }),
-      });
 
-      setSubmitted(true);
-      setEmail("");
-    } catch (err) {
-      console.error("Subscribe error:", err);
-    } finally {
-      setIsSending(false);
-    }
+    window.location.href = `mailto:info@araoyestudios.com?subject=Newsletter Signup&body=Please add this email to your list: ${email}`;
+
+    setSubmitted(true);
+    setEmail("");
   };
-
+  
   const scrollTo = (id: string) => {
     document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
     setMenuOpen(false);
@@ -773,11 +761,10 @@ export default function App() {
                 />
                 <button
                   type="submit"
-                  disabled={isSending}
                   className="group cursor-pointer bg-primary text-primary-foreground px-8 py-4 text-xs tracking-widest uppercase font-['DM_Mono',monospace] font-medium hover:bg-primary/80 transition-colors whitespace-nowrap flex items-center justify-center gap-2 border border-primary disabled:opacity-50"
                   aria-label="Subscribe to ARAOYE STUDIOS updates"
                 >
-                  {isSending ? "Sending..." : "Subscribe"}
+                  Subscribe
                   <ArrowRight size={14} className="group-hover:translate-x-1 transition-transform" />
                 </button>
               </form>
