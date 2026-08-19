@@ -31,7 +31,7 @@ const FILMS = [
 ];
 
 const STATS = [
-  { value: "12+", label: "Original Productions" },
+  { value: "12+", label: "Original Stories" },
   { value: "38", label: "Countries Reached" },
   { value: "2017", label: "Founded" },
 ];
@@ -154,13 +154,6 @@ export default function App() {
   const prevTestimonial = () => {
     setActiveTestimonial((prev) => (prev - 1 + TESTIMONIALS.length) % TESTIMONIALS.length);
   };
-
-  // Builds a rotated list so `activeTestimonial` is always in the middle,
-  // with real neighbors on both sides — no duplicate/clone array needed.
-  const rotatedTestimonials = TESTIMONIALS.map((_, i) => {
-    const index = (activeTestimonial + i) % TESTIMONIALS.length;
-    return { ...TESTIMONIALS[index], originalIndex: index };
-  });
 
   // Centers the active card inside the viewport, in pixels
   useEffect(() => {
@@ -539,8 +532,8 @@ export default function App() {
                 <p className="font-['DM_Mono',monospace] text-primary text-xs tracking-[0.35em] uppercase mb-4">
                   Good Stories Leave a Mark.
                 </p>
-                <h2 className="font-['Playfair_Display',serif] font-black text-4xl md:text-5xl text-foreground leading-tight max-w-2xl">
-                  See what our collaborators have to say.
+                <h2 className="font-['Playfair_Display',serif] font-black text-4xl md:text-5xl text-foreground leading-tight max-w-xl">
+                  See what your audience has to say
                 </h2>
               </div>
             </div>
