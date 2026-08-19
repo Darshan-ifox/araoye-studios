@@ -2,31 +2,48 @@ import { useState, useEffect, useRef } from "react";
 import { ArrowRight, Play, Menu, X, ChevronDown, ChevronUp, Film, Star, Globe, ChevronLeft, ChevronRight } from "lucide-react";
 import { ImageWithFallback } from "@/app/components/figma/ImageWithFallback";
 import heroImage from "@/imports/7_jpg.jpg";
+import logoSvg from "@/imports/logo-white.svg";
 
 const FILMS = [
   {
-    title: "Echoes of Ife",
-    genre: "Epic Fantasy",
-    year: "2025",
+    title: "Yasuke",
+    genre: "Action, Adventure",
+    year: "2029",
     status: "IN PRODUCTION",
-    desc: "A warrior princess navigates the spirit world to reclaim her kingdom in a visually stunning journey rooted in Yoruba mythology.",
-    image: "https://images.unsplash.com/photo-1518709766631-a6a7f45921c3?w=700&h=900&fit=crop&auto=format",
+    desc: "Yasuke is a story of resilience and identity. An epic of a man who refused to be defined by where he came from, only by who he chose to become.",
+    image: "src/imports/Yasuke.jpg",
   },
   {
-    title: "Iron Tide",
-    genre: "Sci-Fi Thriller",
-    year: "2024",
+    title: "Dafe, Friends and All of Mishima",
+    genre: "Comedy, Slice of Life",
+    year: "2027",
     status: "COMING SOON",
-    desc: "On a fractured Earth, a rogue engineer discovers that the machines built to save humanity are evolving their own agenda.",
-    image: "https://images.unsplash.com/photo-1534447677768-be436bb09401?w=700&h=900&fit=crop&auto=format",
+    desc: "Sent away to Mishima's boarding school, Dafe and his friends must trade the comfort of home for the harder lessons of survival, friendship, and growing up on their own.",
+    image: "src/imports/Dafe, Friends and All of Mishima.jpg",
   },
   {
-    title: "The Last Griot",
-    genre: "Drama",
-    year: "2024",
-    status: "RELEASED",
-    desc: "The final living storyteller of a dying civilization carries the memories of a people across an impossible desert.",
-    image: "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=700&h=900&fit=crop&auto=format",
+    title: "Generation Rapture",
+    genre: "Horror",
+    year: "2028",
+    status: "COMING SOON",
+    desc: "As Lagos falls to a zombie apocalypse, a pastor and his family must fight to survive, holding onto faith and each other as the city — and everything they believed — collapses around them.",
+    image: "src/imports/Generation Rapture.jpg",
+  },
+  {
+    title: "Legend of Actor and Bozze",
+    genre: "Action",
+    year: "2029",
+    status: "COMING SOON",
+    desc: "After his master is killed by Bozze, a corrupt and unbeatable ruler, young martial artist Actor trains to become strong enough to avenge him — without losing himself in the process.",
+    image: "src/imports/Legend of Actor and Bozze.jpg",
+  },
+  {
+    title: "Abami",
+    genre: "Adventure",
+    year: "TBA",
+    status: "COMING SOON",
+    desc: "When detention traps a group of kids in a dimension ruled by monsters, they must band together to survive and find their way back home.",
+    image: "src/imports/Abami.jpg",
   },
 ];
 
@@ -71,28 +88,24 @@ const TESTIMONIALS = [
 
 const FAQS = [
   {
-    q: "What kind of animation does Araoye Studios produce?",
-    a: "We create original animated experiences rooted in strong storytelling, distinctive characters, and compelling visual worlds. Our work spans 2D animation, character-driven stories, visual development, and cinematic projects.",
+    q: "What is Araoye Studios?",
+    a: "Araoye Studios is an independent studio dedicated to developing original stories and characters entirely in house. Rather than adapting existing franchises, the studio builds its own universe of intellectual property from the ground up, from concept and world building to full production.",
   },
   {
-    q: "Do you develop original stories and characters?",
-    a: "Yes. Story and character development are an important part of our creative process. We explore ideas, build characters, develop visual worlds, and shape narratives that feel authentic and memorable.",
+    q: "What kind of stories does Araoye Studios focus on?",
+    a: "The studio specializes in bold, genre spanning storytelling: action, adventure, coming of age, and fantasy horror, often rooted in rich cultural settings and universal themes like survival, identity, and resilience. Titles like Generation Rapture and Dafe, Friends, and All of Mishima reflect a commitment to grounding imaginative, high stakes narratives in authentic, character driven worlds.",
   },
   {
-    q: "What kind of projects do you work on?",
-    a: "We collaborate on a range of creative projects, including animated films, short films, music videos, commercials, original IP, and other visual storytelling projects.",
+    q: "Why does Araoye Studios focus on original, in house IP instead of licensed content?",
+    a: "Owning every story from the ground up gives the studio full creative control over character development, world building, and long term storytelling arcs, without the constraints of external rights holders. It also means each IP can grow organically across multiple projects, sequels, or spin offs, all shaped by the studio's own creative vision.",
   },
   {
-    q: "Can you collaborate on an existing animation project?",
-    a: "Absolutely. Whether you need support at a specific stage or are looking for a creative production partner, we can collaborate based on the needs and scope of your project.",
+    q: "What sets Araoye Studios apart as an independent studio?",
+    a: "Independence allows for creative risk taking that larger studios often avoid: unconventional premises, culturally specific settings, and stories that don't follow a formulaic playbook. Every project is developed with a distinct voice, prioritizing originality and emotional depth over safe, market tested formulas.",
   },
   {
-    q: "Which stages of production do you handle?",
-    a: "Depending on the project, our work can span concept development, storyboarding, character design, visual development, animation, direction, and post-production.",
-  },
-  {
-    q: "How can I collaborate with Araoye Studios?",
-    a: "The best place to start is by reaching out with a brief introduction to your project. Tell us what you're creating, where you are in the process, and what kind of collaboration you're looking for. We'll take it from there.",
+    q: "What can audiences expect from Araoye Studios' growing slate of titles?",
+    a: "A diverse portfolio unified by strong character journeys, whether it's a samurai's fight to return home, kids surviving a monster filled dimension, or a martial artist's quest for vengeance. Each story stands on its own, but together they reflect the studio's larger mission: crafting original worlds worth returning to.",
   },
 ];
 
@@ -226,7 +239,7 @@ export default function App() {
               className="font-['Playfair_Display',serif] cursor-pointer font-black text-lg tracking-[0.2em] uppercase text-foreground hover:text-primary transition-colors"
               aria-label="ARAOYE STUDIOS home"
             >
-              ARAOYE<span className="text-primary">.</span>
+              <img src={logoSvg} alt="ARAOYE STUDIOS" className="h-12 w-auto" />
             </button>
 
             <div className="hidden md:flex items-center gap-8">
@@ -784,9 +797,7 @@ export default function App() {
         <section id="contact" className="py-16 border-t border-border bg-secondary/10" aria-label="Contact information">
           <div className="max-w-7xl mx-auto px-6 md:px-10 grid md:grid-cols-3 gap-12">
             <div>
-              <p className="font-['Playfair_Display',serif] font-black text-2xl text-foreground mb-2">
-                ARAOYE<span className="text-primary">.</span>
-              </p>
+              <img src={logoSvg} alt="ARAOYE STUDIOS" className="h-12 w-auto mb-2" />
               <p className="text-muted-foreground text-sm max-w-xs leading-relaxed font-['Outfit',sans-serif]">
                 Independent animation studio. Original worlds. Uncompromising vision.
               </p>
