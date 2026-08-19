@@ -3,6 +3,11 @@ import { ArrowRight, Play, Menu, X, ChevronDown, ChevronUp, Film, Star, Globe, C
 import { ImageWithFallback } from "@/app/components/figma/ImageWithFallback";
 import heroImage from "@/imports/7_jpg.jpg";
 import logoSvg from "@/imports/logo-white.svg";
+import yasukeImage from "@/imports/Yasuke.jpg";
+import dafeFriendsImage from "@/imports/Dafe_Friends.jpg";
+import generationRaptureImage from "@/imports/Generation_Rapture.jpg";
+import legendActorImage from "@/imports/Legend_Actor.jpg";
+import abamiImage from "@/imports/Abami.jpg";
 
 const FILMS = [
   {
@@ -11,7 +16,7 @@ const FILMS = [
     year: "2029",
     status: "IN PRODUCTION",
     desc: "Yasuke is a story of resilience and identity. An epic of a man who refused to be defined by where he came from, only by who he chose to become.",
-    image: "src/imports/Yasuke.jpg",
+    image: yasukeImage,
   },
   {
     title: "Dafe, Friends and All of Mishima",
@@ -19,7 +24,7 @@ const FILMS = [
     year: "2027",
     status: "COMING SOON",
     desc: "Sent away to Mishima's boarding school, Dafe and his friends must trade the comfort of home for the harder lessons of survival, friendship, and growing up on their own.",
-    image: "src/imports/Dafe, Friends and All of Mishima.jpg",
+    image: dafeFriendsImage,
   },
   {
     title: "Generation Rapture",
@@ -27,7 +32,7 @@ const FILMS = [
     year: "2028",
     status: "COMING SOON",
     desc: "As Lagos falls to a zombie apocalypse, a pastor and his family must fight to survive, holding onto faith and each other as the city — and everything they believed — collapses around them.",
-    image: "src/imports/Generation Rapture.jpg",
+    image: generationRaptureImage,
   },
   {
     title: "Legend of Actor and Bozze",
@@ -35,7 +40,7 @@ const FILMS = [
     year: "2029",
     status: "COMING SOON",
     desc: "After his master is killed by Bozze, a corrupt and unbeatable ruler, young martial artist Actor trains to become strong enough to avenge him — without losing himself in the process.",
-    image: "src/imports/Legend of Actor and Bozze.jpg",
+    image: legendActorImage,
   },
   {
     title: "Abami",
@@ -43,7 +48,7 @@ const FILMS = [
     year: "TBA",
     status: "COMING SOON",
     desc: "When detention traps a group of kids in a dimension ruled by monsters, they must band together to survive and find their way back home.",
-    image: "src/imports/Abami.jpg",
+    image: abamiImage,
   },
 ];
 
