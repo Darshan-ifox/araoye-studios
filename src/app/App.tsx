@@ -801,11 +801,11 @@ export default function App() {
               </p>
               <div className="space-y-2">
                 <a
-                  href="mailto:hello@araoyestudios.com"
+                  href="mailto:info@araoyestudios.com"
                   className="block text-foreground hover:text-primary transition-colors text-sm font-['Outfit',sans-serif]"
                   aria-label="Email ARAOYE STUDIOS"
                 >
-                  hello@araoyestudios.com
+                  info@araoyestudios.com
                 </a>
                 <a
                   href="mailto:press@araoyestudios.com"
