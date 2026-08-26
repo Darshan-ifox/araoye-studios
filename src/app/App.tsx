@@ -8,6 +8,7 @@ import dafeFriendsImage from "@/imports/Dafe_Friends.jpg";
 import generationRaptureImage from "@/imports/Generation_Rapture.jpg";
 import legendActorImage from "@/imports/Legend_Actor.jpg";
 import abamiImage from "@/imports/Abami.jpg";
+import aboutImage from "@/imports/about_img.jpg";
 
 const FILMS = [
   {
@@ -462,7 +463,7 @@ export default function App() {
               <div className="md:col-span-5 relative">
                 <div className="aspect-square bg-card overflow-hidden">
                   <img
-                    src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=700&h=700&fit=crop&auto=format"
+                    src={aboutImage}
                     alt="Animation artists at work in ARAOYE STUDIOS"
                     className="w-full h-full object-cover opacity-80"
                   />
