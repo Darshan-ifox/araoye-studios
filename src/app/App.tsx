@@ -9,6 +9,9 @@ import generationRaptureImage from "@/imports/Generation_Rapture.jpg";
 import legendActorImage from "@/imports/Legend_Actor.jpg";
 import abamiImage from "@/imports/Abami.jpg";
 import aboutImage from "@/imports/about_img.jpg";
+import Ogonor_Austin from "@/imports/Ogonor_Austin.jpg";
+import Simbiat_Atinuke_Lawal from "@/imports/Simbiat_Atinuke_Lawal.jpg";
+import Daweng_Pam_Dachomo from "@/imports/Daweng_Pam_Dachomo.jpg";
 
 const FILMS = [
   {
@@ -61,34 +64,22 @@ const STATS = [
 
 const TESTIMONIALS = [
   {
-    quote: "From the first pitch to the final frame, Araoye Studios understood exactly what we wanted to create. Their collaborative process made the entire journey seamless and the final result exceeded expectations.",
-    name: "Amara Coker",
-    role: "Producer · Echoes of Ife",
-    avatar: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=100&h=100&fit=crop&auto=format",
+    quote: "Hilarious 😂😂 and relatable, love love love it❤️❤️",
+    name: "Ogonor Austin",
+    role: "",
+    avatar: Ogonor_Austin,
   },
   {
-    quote: "Araoye Studios understood the heart of our story and transformed it into something visually powerful. Their creativity, attention to detail, and commitment to the work made the entire process incredible.",
-    name: "Tunde Donin",
-    role: "Director · Kizazi: The Ouro",
-    avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&auto=format",
+    quote: "it's entertaining and nostalgic",
+    name: "Simbiat Atinuke Lawal",
+    role: "",
+    avatar: Simbiat_Atinuke_Lawal,
   },
   {
-    quote: "The team brings a rare combination of craft and genuine passion for storytelling. They turned a rough idea into something audiences can truly connect with, start to finish.",
-    name: "Michael Grant",
-    role: "Creative Producer",
-    avatar: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&h=100&fit=crop&auto=format",
-  },
-  {
-    quote: "Working with this team felt less like hiring a studio and more like gaining creative partners who genuinely cared about getting the story right.",
-    name: "Ngozi Adeyemi",
-    role: "Executive Producer",
-    avatar: "https://images.unsplash.com/photo-1531123897727-8f129e1688ce?w=100&h=100&fit=crop&auto=format",
-  },
-  {
-    quote: "Their attention to visual detail and cultural authenticity set them apart from every other studio we considered for this project.",
-    name: "Kwame Mensah",
-    role: "Festival Programmer",
-    avatar: "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=100&h=100&fit=crop&auto=format",
+    quote: "Loved It, Love It, Will Always Love It",
+    name: "Daweng Pam Dachomo",
+    role: "",
+    avatar: Daweng_Pam_Dachomo,
   },
 ];
 
@@ -807,13 +798,6 @@ export default function App() {
                   aria-label="Email ARAOYE STUDIOS"
                 >
                   info@araoyestudios.com
-                </a>
-                <a
-                  href="mailto:press@araoyestudios.com"
-                  className="block text-muted-foreground hover:text-primary transition-colors text-sm font-['Outfit',sans-serif]"
-                  aria-label="Press inquiries"
-                >
-                  press@araoyestudios.com
                 </a>
               </div>
             </div>
